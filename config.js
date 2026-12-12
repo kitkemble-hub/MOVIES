@@ -1,2 +1,1 @@
-// Paste your Firebase Realtime Database URL between the quotes.
-window.MOVIES_DATABASE = "";
+window.MOVIES_DATABASE = "https://movies-f3802-default-rtdb.firebaseio.com/";
